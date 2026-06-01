@@ -17,7 +17,7 @@ st.set_page_config(
 @st.cache_resource
 def load_and_train_model():
     # Load your cleaned dataset
-    df = pd.read_csv("TC-Churn/TC-Churn-cleaned.csv")
+    df = pd.read_csv("TC-Churn-cleaned.csv")
     
     X = df.drop(columns=["Churn_Yes"])
     y = df["Churn_Yes"]
