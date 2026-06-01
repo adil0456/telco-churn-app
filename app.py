@@ -12,6 +12,15 @@ st.set_page_config(
     page_icon="🔮",
     layout="wide"
 )
+# --- HIDE STREAMLIT HEADER, FOOTER AND GITHUB ICON ---
+hide_streamlit_style = """
+            <style>
+            #MainMenu {visibility: hidden;}
+            footer {visibility: hidden;}
+            header {visibility: hidden;}
+            </style>
+            """
+st.markdown(hide_streamlit_style, unsafe_allow_html=True)
 
 # --- STEP 2: LOAD DATA AND TRAIN MODEL (Caching keeps it ultra-fast) ---
 @st.cache_resource
